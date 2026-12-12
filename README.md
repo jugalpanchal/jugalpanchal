@@ -1,8 +1,8 @@
 ### Hi 👋 I'm Jugal
 
 - 💝 Passionate about Computer Science, Programming, Driving and Building impactful products.
-- 🚀 Currently working with Data Engineering technologies and tools on AWS Cloud and integrating AI/ML/LLMs into data pipelines and platform.
-- 📚 Actively learning AI/ML/LLMs and advancing Staff-Level engineering skills.
+- 🚀 Using data engineering technologies and tools to build cloud data platforms and pipelines that integrate machine learning and large language models.
+- 📚 Deepening expertise in AI, machine learning and large language models while building staff and principal level technical leadership skills.
 - 🤝 Excited to collaborate on Software and Data Engineering projects, including Open Source contributions.
 - 🔭 Seeking guidance to refine my expertise as a Staff Software/Data Engineer.
 - 💬 Ask me about Software/Data Technologies stack, AWS Cloud, AI/ML/LLMs, Data Pipelines Design, System Design, DSA, SQL, Backend Applications, REST APIs, Market and Career Advice.
